@@ -1,0 +1,39 @@
+# Java / Maven
+target/
+*.class
+*.jar
+!**/test/**/*.jar
+
+# Spring Boot
+*.log
+application-local.properties
+
+# Frontend
+node_modules/
+dist/
+.vite/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# ML models (regenerate with train_model.py)
+ml-service/models/*.pkl
+
+# Environment
+.env
+*.env.local
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+.DS_Store
+
+# Docker
+.dockerignore
