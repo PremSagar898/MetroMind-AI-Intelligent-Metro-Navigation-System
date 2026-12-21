@@ -1,5 +1,8 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "/" }],
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "https://metromind-api.onrender.com/api/:path*" },
+    { "source": "/(.*)", "destination": "/" }
+  ],
   "buildCommand": "npm run build",
   "outputDirectory": "dist"
 }
